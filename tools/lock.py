@@ -104,7 +104,7 @@ button:disabled { opacity: 0.6; cursor: progress; }
   <input id="p" name="password" type="password" autocomplete="off" required>
   <button id="b" type="submit">Open</button>
   <p id="msg" role="alert"></p>
-  <p class="contact">Questions: <a href="mailto:matthias.haeni@nfa.ch">matthias.haeni@nfa.ch</a></p>
+  <p class="contact">Questions: <a href="mailto:info@nfa.ch">info@nfa.ch</a></p>
 </form>
 <script>
 (() => {
