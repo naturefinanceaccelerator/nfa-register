@@ -97,7 +97,7 @@
   "baselineT0Note": "Baseline over two years: 2026 plus 2027",
   "nextVerification": null,
   "registered": "2026-11-08",
-  "lastUpdated": "2026-11-17"
+  "lastUpdated": "2026-12-05"
  },
  "schedule": [
   {
@@ -626,8 +626,9 @@
    "role": "Independent reference areas",
    "type": "Remote sensing, analysis",
    "url": "https://belian.earth",
-   "logo": null,
-   "logoConfirmed": false
+   "logo": "data/projects/mellingen/logos/belian-earth.png",
+   "logoConfirmed": true,
+   "logoConfirmedOn": "2026-11-09"
   },
   {
    "id": "svarmi",
@@ -635,8 +636,9 @@
    "role": "Drone LiDAR, multispectral flights",
    "type": "Measurement provider",
    "url": "https://svarmi.com",
-   "logo": null,
-   "logoConfirmed": false
+   "logo": "data/projects/mellingen/logos/svarmi2.png",
+   "logoConfirmed": true,
+   "logoConfirmedOn": "2026-12-01"
   },
   {
    "id": "dnair",
@@ -661,12 +663,23 @@
   {
    "id": "climate-farmers",
    "name": "Climate Farmers",
-   "role": "Soil sampling, regenerative agriculture training",
-   "type": "Agronomy partner",
+   "role": "Soil sampling, subcontracted by Climate Farmers Academy",
+   "group": "further",
+   "type": "Measurement provider",
    "url": "https://www.climatefarmers.org",
    "logo": "data/projects/mellingen/logos/climate-farmers.png",
    "logoConfirmed": true,
    "logoConfirmedOn": "2026-11-09"
+  },
+  {
+   "id": "climate-farmers-academy",
+   "name": "Climate Farmers Academy",
+   "role": "Regenerative agriculture training on the farm",
+   "group": "further",
+   "type": "Regenerative agriculture",
+   "url": null,
+   "logo": null,
+   "logoConfirmed": false
   },
   {
    "id": "creanatira",
@@ -1498,6 +1511,10 @@
  "licence": "CC-BY-4.0",
  "changelog": [
   {
+   "date": "2026-12-05",
+   "change": "Climate Farmers Academy added (regenerative agriculture training). Climate Farmers kept for soil sampling, as subcontractor of Climate Farmers Academy. Both listed under further partners. Logos confirmed: Svarmi (vertical version), belian.earth."
+  },
+  {
    "date": "2026-11-17",
    "change": "Renamed to Mellingen – Biodiversity corridor (Äbereich plus Letzi). Summary plus full record views. Basket: earthworms in, butterflies plus grasshoppers out. Developers, funders, sites, reference area, work on the ground added. Logos confirmed: DNAir, Synature, agricultura regeneratio, Pro Natura Aargau, creaNatira."
   },
@@ -1518,6 +1535,6 @@
   "repo": "https://github.com/naturefinanceaccelerator/nfa-001-mellingen",
   "file": "https://raw.githubusercontent.com/naturefinanceaccelerator/nfa-001-mellingen/main/nfa-project.json",
   "origin": "github",
-  "collected": "2026-12-02T21:37Z"
+  "collected": "2026-12-05T19:28Z"
  }
 }

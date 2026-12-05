@@ -246,6 +246,7 @@
           "id": { "type": "string" },
           "name": { "type": "string" },
           "role": { "type": "string" },
+          "group": { "enum": ["further"], "description": "Optional. 'further' lists the organisation under Further partners, even when it provides measurements or data" },
           "type": { "type": "string" },
           "url": { "type": ["string", "null"] },
           "ror": { "type": ["string", "null"] },

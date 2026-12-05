@@ -1,7 +1,7 @@
 {
  "register": "NFA Project Register",
  "schemaVersion": "0.1",
- "generated": "2026-12-02",
+ "generated": "2026-12-05",
  "totals": {
   "projects": 1,
   "hectares": 20,
@@ -69,14 +69,14 @@
     "datasets": 12,
     "datasetsAvailable": 0,
     "agreements": 7,
-    "organisations": 15
+    "organisations": 16
    },
    "disclosure": {
+    "not-disclosed": 1,
     "public": 11,
-    "on-request": 11,
-    "not-disclosed": 1
+    "on-request": 11
    },
-   "lastUpdated": "2026-11-17"
+   "lastUpdated": "2026-12-05"
   }
  ]
 }

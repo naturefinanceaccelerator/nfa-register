@@ -445,7 +445,8 @@
   </section>` : "";
 
   /* ---------- organisations. Grouped by what they do in the project: developers plus funders in the
-     order of the project file, everyone else by name. An organisation appears once, in its first group. */
+     order of the project file, everyone else by name. An organisation appears once, in its first group.
+     group: "further" in the project file keeps an organisation under Further partners. */
   const ids = (v) => (Array.isArray(v) ? v : v ? [v] : []);
   const measuring = new Set([...(p.measurements || []), ...(p.datasets || [])].flatMap((x) => ids(x.provider)));
   const byName = (a, b) => a.name.localeCompare(b.name, "en", { sensitivity: "base" });
@@ -454,7 +455,7 @@
   const orgGroups = [
     [developers.length > 1 ? "Project developers" : "Project developer", take(developers.map((i) => orgs[i]))],
     [funders.length > 1 ? "Funders" : "Funder", take(funders.map((i) => orgs[i]))],
-    ["Measurement plus data", take(p.organisations.filter((o) => measuring.has(o.id)).sort(byName))],
+    ["Measurement plus data", take(p.organisations.filter((o) => measuring.has(o.id) && o.group !== "further").sort(byName))],
     ["Further partners", take(p.organisations.slice().sort(byName))],
   ].filter(([, list]) => list.length);
   const orgCard = (o) => `
